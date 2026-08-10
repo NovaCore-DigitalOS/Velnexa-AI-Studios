@@ -1,0 +1,6 @@
+{
+  "name": "Velnxa AI Studios",
+  "description": "AI Creative Production Studio - AI powered commercials, product photography, UGC, spokesperson videos, and creative campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
